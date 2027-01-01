@@ -1,7 +1,7 @@
 ---
 # vars file for credhub
-credhub_os: '{{ ansible_system | lower }}'
-credhub_arch: '{{ credhub_arch_map[ansible_architecture] }}'
+credhub_os: '{{ ansible_facts["system"] | lower }}'
+credhub_arch: '{{ credhub_arch_map[ansible_facts["architecture"]] }}'
 credhub_platform: '{{ credhub_os }}-{{ credhub_arch }}'
 credhub_tgz: credhub-{{ credhub_platform }}-{{ credhub_ver }}.tgz
 credhub_tmp_tgz: '{{ credhub_tmp_dir | default("/tmp") }}/{{ credhub_tgz }}'

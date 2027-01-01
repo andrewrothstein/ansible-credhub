@@ -1,8 +1,9 @@
 ---
 # defaults file for credhub
-credhub_ver: 2.9.43
+credhub_ver: 2.9.65
 
 credhub_arch_map:
+  aarch64: arm64
   arm64: arm64
   x86_64: amd64
 
@@ -20,3 +21,205 @@ credhub_checksums:
     linux-amd64: sha256:7a7edcf4b9a7c1dd49d695cecc105bfa15faa489adc9f1c96fa9fd87b7d10b46
     # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.43/credhub-windows-amd64-2.9.43.tgz
     windows-amd64: sha256:b0f103c48e70e2e39d604166a3a1ec60dfbabc7c793dd660ffffbfc4040f613c
+  '2.9.44':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.44/credhub-darwin-amd64-2.9.44.tgz
+    darwin-amd64: sha256:3c55df71aac2e0d77482bb909a89803f3d9b4b4fc1082dd9ff6636f1f3b1250e
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.44/credhub-darwin-arm64-2.9.44.tgz
+    darwin-arm64: sha256:6f70cd9f16599f30a48d8e7e1ea803ee2389f1ceb23b018e621d7e537662a88f
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.44/credhub-linux-amd64-2.9.44.tgz
+    linux-amd64: sha256:6fc2f717c5ce074141b35ab0fd89e1eb6b190e5f20fe31536a782764510ac5b1
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.44/credhub-windows-amd64-2.9.44.tgz
+    windows-amd64: sha256:ab815276fbc90ff54f8f0697ea5d173a572c2370cb04381365eb72a5041e71b2
+  '2.9.45':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.45/credhub-darwin-amd64-2.9.45.tgz
+    darwin-amd64: sha256:958d740186593b5b4dbd5ebc9ec58fcb3047052af422820af8c226b9c9b1714d
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.45/credhub-darwin-arm64-2.9.45.tgz
+    darwin-arm64: sha256:a163c8cbf466ec2f229380c90b529a4bea9a846e3c3d2038a295e351ec2cd7ff
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.45/credhub-linux-amd64-2.9.45.tgz
+    linux-amd64: sha256:c1b4bf8ee21815abd6e1745e1751cbed625ffb0c6b9e9ae640dc12a05909b3dc
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.45/credhub-windows-amd64-2.9.45.tgz
+    windows-amd64: sha256:a639b6bd78c76969bd290264fffeb5d1baa6e6964835f6438a848cf309c5b244
+  '2.9.46':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.46/credhub-darwin-amd64-2.9.46.tgz
+    darwin-amd64: sha256:8e635c7da2c2131faf7e437b8dce665f983c8953a3f5e57ee9f1e2534c59057b
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.46/credhub-darwin-arm64-2.9.46.tgz
+    darwin-arm64: sha256:ed7222b113a367b86b0e0688c60c6e1fa44d12dc89792e066f13e8b829e97ba3
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.46/credhub-linux-amd64-2.9.46.tgz
+    linux-amd64: sha256:2e783a11a0b8c4f079c42b9f741da701a53ec093effa1fb679b730af4a9f07dd
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.46/credhub-windows-amd64-2.9.46.tgz
+    windows-amd64: sha256:88b78f078655d6fe2657d0342c0fb37b786b0a534cc9fa35bd719dd5c56de1c0
+  '2.9.47':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.47/credhub-darwin-amd64-2.9.47.tgz
+    darwin-amd64: sha256:6b17c1c2b0cd4411bdc3209d302da4e15da512b3c56ed33e24c0af5310098e98
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.47/credhub-darwin-arm64-2.9.47.tgz
+    darwin-arm64: sha256:aed4a6652502e15434fea13d8b1deb8cfad4c2eca58040605924a290d771ed62
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.47/credhub-linux-amd64-2.9.47.tgz
+    linux-amd64: sha256:39cf7dfb2bde3285d3a4cb859f1573b3882796fcc008fa8df91e2eb4699e7e5b
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.47/credhub-windows-amd64-2.9.47.tgz
+    windows-amd64: sha256:2b3e331419932945bf2be63eb41ccf7a383ac3a0e1ae3bc0ce5fc670ff1678d8
+  '2.9.48':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.48/credhub-darwin-amd64-2.9.48.tgz
+    darwin-amd64: sha256:69f6e8293140611a807489acbd42b577e3aec12ca55f4a9e3df04f3ac3cd05d6
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.48/credhub-darwin-arm64-2.9.48.tgz
+    darwin-arm64: sha256:8cdfc8481c2babce5d5bb96f2cd5c88ed7960da029ce6543fa7c1808a8bd99a0
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.48/credhub-linux-amd64-2.9.48.tgz
+    linux-amd64: sha256:fb5d2ab2b283a70f88b2322b77d087154587d33455d6238e30ea5c94921bd0a6
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.48/credhub-windows-amd64-2.9.48.tgz
+    windows-amd64: sha256:dc21b3fd1c85a6d5f8041db40dea0b194fbf653cbcfc6c117dca63fec7ffd714
+  '2.9.49':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.49/credhub-darwin-amd64-2.9.49.tgz
+    darwin-amd64: sha256:24f8628b29c65b018a8dff6458a59e37b3ce93ac0ebd2b9fd67bce085a690683
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.49/credhub-darwin-arm64-2.9.49.tgz
+    darwin-arm64: sha256:bd066be6ad50ed0207b15a57adbaa337475ddcb8e458fa9e14abcef1f98a2549
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.49/credhub-linux-amd64-2.9.49.tgz
+    linux-amd64: sha256:307c2e151e363251aeeb498a06cd8a284ee0a2d7e3696e526b30737df8f53caa
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.49/credhub-windows-amd64-2.9.49.tgz
+    windows-amd64: sha256:fd7264eeabf178e8ec645fba5ca972e3c173f8dceb5edcae894cb04b184a8540
+  '2.9.50':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.50/credhub-darwin-amd64-2.9.50.tgz
+    darwin-amd64: sha256:ea63f6fbc230b39d49ccfd4b153f2721e9e168b29b84c9eb7fcd7cd98608efb0
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.50/credhub-darwin-arm64-2.9.50.tgz
+    darwin-arm64: sha256:d0f03e6777c8ff2b5970f59eccaf76a9ec20ea99876838dd2ba1979ec433104b
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.50/credhub-linux-amd64-2.9.50.tgz
+    linux-amd64: sha256:75990895ec297442750dd7221919edb4d90dad6fbffd16ccdd55c54f399e5c8d
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.50/credhub-windows-amd64-2.9.50.tgz
+    windows-amd64: sha256:dbb1c64855fc5046080515e2f496630f24f99bf6b36b56b7782249646b3c7cf3
+  '2.9.51':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.51/credhub-darwin-amd64-2.9.51.tgz
+    darwin-amd64: sha256:3c636a782fa21c36606513da17a10ce5db8afcf6db3abe079b3ee9ae8b497df6
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.51/credhub-darwin-arm64-2.9.51.tgz
+    darwin-arm64: sha256:b61e45d0f3e334620fb2960bbadff5d42c9b342e1fcd3f4df0cc4748836b0a36
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.51/credhub-linux-amd64-2.9.51.tgz
+    linux-amd64: sha256:f633257aa4d5d25938765a0a347988a3cea1def3708205024aba6e13b8ad7eb9
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.51/credhub-windows-amd64-2.9.51.tgz
+    windows-amd64: sha256:e0a834e557ebce869a06d2e754262d96da36baefebf0f9a332b98222ee9e91fd
+  '2.9.52':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.52/credhub-darwin-amd64-2.9.52.tgz
+    darwin-amd64: sha256:e6f3c5d173c08edc03eb808d7febd7720967c5d765227e894d15212cafc923a1
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.52/credhub-darwin-arm64-2.9.52.tgz
+    darwin-arm64: sha256:b3560381d343a86f95e0f083a6dde21a29be058dd895941954d0aca06a6f9bc5
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.52/credhub-linux-amd64-2.9.52.tgz
+    linux-amd64: sha256:8e0bc2f1d9a69b41d59036ee5469c34a9ee647c217a64618afa302bd7b57ff8f
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.52/credhub-windows-amd64-2.9.52.tgz
+    windows-amd64: sha256:c2d4bc38d0db69661d2f0cab350afda023dab7fe580f9e538109349ddff01a2c
+  '2.9.53':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.53/credhub-darwin-amd64-2.9.53.tgz
+    darwin-amd64: sha256:6742ac642c44851a9eb0f7f689fd782b0309986d95712eb8637075f9c886d6cd
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.53/credhub-darwin-arm64-2.9.53.tgz
+    darwin-arm64: sha256:ee46fb4f4b055019c07e7fcee9e43f2a6249f1447eb1b86a22c77fbf97dcf93c
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.53/credhub-linux-amd64-2.9.53.tgz
+    linux-amd64: sha256:2863a19634f24eea71171cfecaca1499550a75a9564f40a6787c72522028f121
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.53/credhub-windows-amd64-2.9.53.tgz
+    windows-amd64: sha256:0c03154fbb3466961c49b593c0af6087f90089e40eab05dc7cf7bd1b161b8a04
+  '2.9.54':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.54/credhub-darwin-amd64-2.9.54.tgz
+    darwin-amd64: sha256:d75890aa1a9e88d6325c19f72ed9a737d5d0d596a3d4ebd11c70451c0b4fd4e7
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.54/credhub-darwin-arm64-2.9.54.tgz
+    darwin-arm64: sha256:eec57b4975704ed811a1fc347129e39096c3e07372fd70586ae28853040402fb
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.54/credhub-linux-amd64-2.9.54.tgz
+    linux-amd64: sha256:7636fba8754a8cf6afeb9ff6878f1fabd189d3831fe9b4487c8feced82678009
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.54/credhub-windows-amd64-2.9.54.tgz
+    windows-amd64: sha256:0dd87c9e2fb4eccefb4731a6205e364d3b9971dd20cc0506c30a5d0a1ede8d37
+  '2.9.55':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.55/credhub-darwin-amd64-2.9.55.tgz
+    darwin-amd64: sha256:70902ca18b4ac516003a208845497e920b2d2970057808d78a61fc7a9d0678b0
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.55/credhub-darwin-arm64-2.9.55.tgz
+    darwin-arm64: sha256:3c4b211c407c253d6b13dbd7dd0b52b47c53811de911c060a61ef4820d52a874
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.55/credhub-linux-amd64-2.9.55.tgz
+    linux-amd64: sha256:322a427b002f18bdf031a4e7be1a0bac767860f0eec6024d78cfa8e17aa2f8b6
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.55/credhub-windows-amd64-2.9.55.tgz
+    windows-amd64: sha256:0f7c755b4506ac5cd6b7a0e5594d6cb9302356b5bfdaa899cf9bd1524fb42afa
+  '2.9.56':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.56/credhub-darwin-amd64-2.9.56.tgz
+    darwin-amd64: sha256:8ebb3a3cfa382101c1998ceb0eadbc24187cd52bb3138b830b4cb8d2c2c4e342
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.56/credhub-darwin-arm64-2.9.56.tgz
+    darwin-arm64: sha256:c4cf71214c08dbd36580da15dbb31d0b59e171389c7753bffc9f8988e2299be1
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.56/credhub-linux-amd64-2.9.56.tgz
+    linux-amd64: sha256:da006a109fccddc900048001753dab81d1dbd2160bb48aab2643c944522a3933
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.56/credhub-windows-amd64-2.9.56.tgz
+    windows-amd64: sha256:17d862220ba227d32a23fa9a4a5ba3c1a3aa40f2a4c04f9ff8574658d62af105
+  '2.9.57':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.57/credhub-darwin-amd64-2.9.57.tgz
+    darwin-amd64: sha256:6a45ec4a1c2b841a98cb51f5e1e95168d381c990a66caef891e5aa7155b4c640
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.57/credhub-darwin-arm64-2.9.57.tgz
+    darwin-arm64: sha256:9363dda7bda0807e933e8a4f738cda0220a39ff85f426075dcce6d652d1f5b57
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.57/credhub-linux-amd64-2.9.57.tgz
+    linux-amd64: sha256:c101391e13be84b1c0d8854559b99d3183535ad0398e5f28e793f3f029c34843
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.57/credhub-windows-amd64-2.9.57.tgz
+    windows-amd64: sha256:5bba6ab094320c522459ced5e31e041b9d50d7c51cd2772f50688bfadf83d1c2
+  '2.9.58':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.58/credhub-darwin-amd64-2.9.58.tgz
+    darwin-amd64: sha256:c7b39d8688c13a8a8725527a008bacba375382e95171784caef848470bdc8945
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.58/credhub-darwin-arm64-2.9.58.tgz
+    darwin-arm64: sha256:0f9d1d08736c3b92ae8f15b81ef15a03340f9fd68adaf3b4a979d53e18a3411a
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.58/credhub-linux-amd64-2.9.58.tgz
+    linux-amd64: sha256:407080ca1e2a1c76b0f102edd0a2e1605731e43d3c38caf79d1e007cf3bd2ac7
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.58/credhub-windows-amd64-2.9.58.tgz
+    windows-amd64: sha256:c69792b395c5ff0ad402c6e357f316379dbcd669a2eeb9ebf301d8667f6ac171
+  '2.9.59':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.59/credhub-darwin-amd64-2.9.59.tgz
+    darwin-amd64: sha256:71dff2d533e7af732baec59c3caaab0724f767bcd4f2fed0a368f5c81d300a17
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.59/credhub-darwin-arm64-2.9.59.tgz
+    darwin-arm64: sha256:e548ac1f2ca2cac255d3b56da8b99ad7f073548757303e7a4d5ee9965921d60a
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.59/credhub-linux-amd64-2.9.59.tgz
+    linux-amd64: sha256:faf75bedb058053d649cfdd8e19fb56b323f954ba78a3df101b023339c1b21d2
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.59/credhub-windows-amd64-2.9.59.tgz
+    windows-amd64: sha256:caa87577e15a378c6371d5ee06ba6af690f91f72030812185ff9ffdaee475efc
+  '2.9.60':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.60/credhub-darwin-amd64-2.9.60.tgz
+    darwin-amd64: sha256:e4106bfde75bd1a7f89fb2244d4ce7a9a903e32b432c0949026152b45fdd76e2
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.60/credhub-darwin-arm64-2.9.60.tgz
+    darwin-arm64: sha256:10ba1afe23035f0b364f2f971efcba0ff06ec8f6e9a148b0dc55b1e1d61c1c36
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.60/credhub-linux-amd64-2.9.60.tgz
+    linux-amd64: sha256:e6018cf5a12f399d5bc9b2a89926551113e0ceac57856519d01a6f435a8619e0
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.60/credhub-windows-amd64-2.9.60.tgz
+    windows-amd64: sha256:dd764a12d3476b7895bb8881f7ab976a79743c42828f989a8d88510cbd86d597
+  '2.9.61':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.61/credhub-darwin-amd64-2.9.61.tgz
+    darwin-amd64: sha256:7d13cfeed54e75ba15dd9b06fe3e8a441af754e0b3c41af7f0836998c1406ef8
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.61/credhub-darwin-arm64-2.9.61.tgz
+    darwin-arm64: sha256:1f211cb4fe92cf2380e09fdab209696cada1c1d05d92b3af1606c17ec50795c4
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.61/credhub-linux-amd64-2.9.61.tgz
+    linux-amd64: sha256:4d37398135faa631755928ca25abdc3931a6465b6590b2842ab14c4d701d6c6d
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.61/credhub-windows-amd64-2.9.61.tgz
+    windows-amd64: sha256:51f2f4f30868f9a17960d84e16eaa64abc0fbd0ff7b6197c02cff40bdce8dd9b
+  '2.9.62':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.62/credhub-darwin-amd64-2.9.62.tgz
+    darwin-amd64: sha256:6a82f6f5496496790db68ba2ff5facf409361e48b3804d01e3ce626d886acd4b
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.62/credhub-darwin-arm64-2.9.62.tgz
+    darwin-arm64: sha256:57fd3d4be5a8f812e9cd786dbee25f1dc28556ac6af342bbf1e6ffb76f341c6f
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.62/credhub-linux-amd64-2.9.62.tgz
+    linux-amd64: sha256:1b933e23d8a531b31ac802fa16d7479e029ac07c6c2598f06a01182ce5fe1001
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.62/credhub-windows-amd64-2.9.62.tgz
+    windows-amd64: sha256:39da7d3db1efd975f1413d887c1989c73262773dbdc7dd1b314987bfa51d710e
+  '2.9.63':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.63/credhub-darwin-amd64-2.9.63.tgz
+    darwin-amd64: sha256:1499bdfb88bd28adcf060c0431b4a84b113b0527f1f4d2125b0f60a1c6a26154
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.63/credhub-darwin-arm64-2.9.63.tgz
+    darwin-arm64: sha256:fa34409b78538c90acfb1a90aa53c6fce6b8e5696aeffc0c911a2d0e85ac59ef
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.63/credhub-linux-amd64-2.9.63.tgz
+    linux-amd64: sha256:960138e04802da27f1eb56f339b168e309d16348fd82e434d25c3ae258cd64d1
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.63/credhub-windows-amd64-2.9.63.tgz
+    windows-amd64: sha256:5f1b1c6cfc3219887cb877ea1edc352dfbe5ed7a382702b086f75dd7c55fb566
+  '2.9.64':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.64/credhub-darwin-amd64-2.9.64.tgz
+    darwin-amd64: sha256:80d466ba942e331dd405d2429f4b1d645a9b33d13b4de20247cf752ecdb8d4da
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.64/credhub-darwin-arm64-2.9.64.tgz
+    darwin-arm64: sha256:8f3f80489a15fd637f57e2a770b73a20751db8b1a8b9073cf1f422df76643f6e
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.64/credhub-linux-amd64-2.9.64.tgz
+    linux-amd64: sha256:69fbcf85638934c0c71304e3ac0ea8aa2907b8372e3a96548200f61067f1a071
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.64/credhub-linux-arm64-2.9.64.tgz
+    linux-arm64: sha256:e0cbe7fca7e3aebe683f83ee681734a97b0ebba48dfd5af2afece4c4e5369d81
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.64/credhub-windows-amd64-2.9.64.tgz
+    windows-amd64: sha256:7393e5636b10e0fb4590e9cbce410a550e4c6637bf4d91debb1095addd34ae40
+  '2.9.65':
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.65/credhub-darwin-amd64-2.9.65.tgz
+    darwin-amd64: sha256:e0f9c82891ecd50641f35b8656a57329941e360b41d0d88594efab02c320f507
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.65/credhub-darwin-arm64-2.9.65.tgz
+    darwin-arm64: sha256:b994fe025929f6ff75cc1cc218c1f1a295da298d0c08894457ac396764e56d25
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.65/credhub-linux-amd64-2.9.65.tgz
+    linux-amd64: sha256:fc248caa9e6f1dc6e621e90568bd8928480f0ab39550c395593a07f2a87b583c
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.65/credhub-linux-arm64-2.9.65.tgz
+    linux-arm64: sha256:f77b8ee0e6367c945b835c26ec1a07918b92ac106a267077d9801c4d45fed046
+    # https://github.com/cloudfoundry-incubator/credhub-cli/releases/download/2.9.65/credhub-windows-amd64-2.9.65.tgz
+    windows-amd64: sha256:6b4e3216eaf5e5df2f0191d13cc60407fdae18933a4809f98f4057ce7fa54c56

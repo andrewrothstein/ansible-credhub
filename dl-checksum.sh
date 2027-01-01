@@ -29,7 +29,8 @@ dl_ver() {
     dl $ver darwin amd64
     dl $ver darwin arm64
     dl $ver linux amd64
+    dl $ver linux arm64
     dl $ver windows amd64
 }
 
-dl_ver ${1:-2.9.43}
+dl_ver ${1:-2.9.65}
